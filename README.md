@@ -4,6 +4,13 @@ A private board on claude.ai (a page with its own database) that keeps every ask
 
 一块放在 claude.ai 上的私人看板（页面自带数据库）：每件事一个固定编号，按优先级分列，有状态、分区，可以在卡片上改标题，删掉的能从“已删除”里放回。界面可以在中文和英文之间切换。
 
+<img width="1425" height="692" alt="image" src="https://github.com/user-attachments/assets/d1c49824-1739-4473-b452-16fb416bc8ba" />
+English
+
+<img width="1420" height="706" alt="image" src="https://github.com/user-attachments/assets/fbde3cfd-60d3-4da5-b05c-f8258099f067" />
+中文版
+
+
 ## Install / 安装
 
 - **claude.ai**: Customize > Skills > Upload skill, choose `pin.skill`. / 在 Customize > Skills > Upload skill 里上传 `pin.skill`。
